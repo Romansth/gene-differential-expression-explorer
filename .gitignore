@@ -1,0 +1,11 @@
+.Python
+build/
+venv/
+.env
+.venv
+.env.local
+.vscode/
+.DS_Store
+qr-code.png
+screenshot1.png
+screenshot2.png

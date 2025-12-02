@@ -1,0 +1,5 @@
+gene,Control_1,...,Control_6,Treatment_1,...,Treatment_6
+Gene_ClearUp,58,...,47,309,...,337
+Gene_ClearDown,553,...,608,173,...,187
+Gene_HighVar,313,...,262,361,...,430
+Gene_SmallFC,403,...,399,496,...,503

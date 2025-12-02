@@ -1,0 +1,5 @@
+gene,Control_1,Control_2,Control_3,Control_4,Control_5,Control_6,Treatment_1,Treatment_2,Treatment_3,Treatment_4,Treatment_5,Treatment_6
+Gene_UP,105,95,110,102,98,108,410,390,420,405,385,415
+Gene_DOWN,520,480,500,510,495,525,105,95,110,100,98,115
+Gene_NonSig,245,255,260,250,240,265,265,240,250,270,245,255
+Gene_LowCount,6,4,5,7,5,6,8,5,7,6,9,7
